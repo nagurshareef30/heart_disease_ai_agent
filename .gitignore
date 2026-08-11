@@ -1,0 +1,12 @@
+python/
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.pyc
+.streamlit/
+.ipynb_checkpoints/
+saved_models/*
+!saved_models/.gitkeep
+
